@@ -1,0 +1,1057 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/png" href="images/Inidhu-favicon.png" />
+    <title>Inidhu Education Foundation - Empowering Through Education</title>
+    <script src="https://cdn.tailwindcss.com/3.4.16"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: { primary: "#4A90E2", secondary: "#50C878" },
+            borderRadius: {
+              none: "0px",
+              sm: "4px",
+              DEFAULT: "8px",
+              md: "12px",
+              lg: "16px",
+              xl: "20px",
+              "2xl": "24px",
+              "3xl": "32px",
+              full: "9999px",
+              button: "8px",
+            },
+          },
+        },
+      };
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Merriweather:wght@300;400;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.min.css"
+    />
+    <style>
+      :where([class^="ri-"])::before {
+        content: "\f3c2";
+      }
+      body {
+        font-family: "Merriweather", serif;
+      }
+      h1,
+      h2,
+      h3,
+      h4,
+      h5,
+      h6,
+      .nav-link {
+        font-family: "Montserrat", sans-serif;
+      }
+      .hero-section {
+        /* background-image: url("https://readdy.ai/api/search-image?query=education%2520foundation%2520with%2520diverse%2520group%2520of%2520happy%2520children%2520in%2520classroom%2520learning%2520environment%2520with%2520soft%2520natural%2520lighting%2520coming%2520from%2520left%2520side%2520creating%2520gradient%2520effect%2520perfect%2520for%2520text%2520overlay%2520on%2520left%2520side%2520professional%2520photography&width=1920&height=1080&seq=1&orientation=landscape"); */
+        background-size: cover;
+        background-position: center;
+      }
+      .hero-overlay {
+        background: linear-gradient(
+          90deg,
+          rgba(0, 0, 0, 0.75) 0%,
+          /* Darker start for text readability */ rgba(0, 0, 0, 0.6) 50%,
+          rgba(0, 0, 0, 0.3) 80%,
+          rgba(0, 0, 0, 0) 100%
+        );
+      }
+      input[type="number"]::-webkit-inner-spin-button,
+      input[type="number"]::-webkit-outer-spin-button {
+        -webkit-appearance: none;
+        margin: 0;
+      }
+      .nav-link {
+        position: relative;
+      }
+      .nav-link::after {
+        content: "";
+        position: absolute;
+        width: 0;
+        height: 2px;
+        bottom: -2px;
+        left: 0;
+        background-color: #4a90e2;
+        transition: width 0.3s ease;
+      }
+      .nav-link.active::after,
+      .nav-link:hover::after {
+        width: 100%;
+      }
+      .custom-checkbox {
+        display: none;
+      }
+      .checkbox-label {
+        display: flex;
+        align-items: center;
+        cursor: pointer;
+      }
+      .checkbox-custom {
+        width: 20px;
+        height: 20px;
+        border: 2px solid #4a90e2;
+        border-radius: 4px;
+        margin-right: 10px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        transition: all 0.2s ease;
+      }
+      .checkbox-custom i {
+        color: white;
+        font-size: 12px;
+        visibility: hidden;
+      }
+      .custom-checkbox:checked + .checkbox-label .checkbox-custom {
+        background-color: #4a90e2;
+      }
+      .custom-checkbox:checked + .checkbox-label .checkbox-custom i {
+        visibility: visible;
+      }
+      .custom-switch {
+        position: relative;
+        display: inline-block;
+        width: 50px;
+        height: 24px;
+      }
+      .custom-switch input {
+        opacity: 0;
+        width: 0;
+        height: 0;
+      }
+      .switch-slider {
+        position: absolute;
+        cursor: pointer;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background-color: #ccc;
+        transition: 0.4s;
+        border-radius: 24px;
+      }
+      .switch-slider:before {
+        position: absolute;
+        content: "";
+        height: 18px;
+        width: 18px;
+        left: 3px;
+        bottom: 3px;
+        background-color: white;
+        transition: 0.4s;
+        border-radius: 50%;
+      }
+      input:checked + .switch-slider {
+        background-color: #4a90e2;
+      }
+      input:checked + .switch-slider:before {
+        transform: translateX(26px);
+      }
+      .counter {
+        font-family: "Montserrat", sans-serif;
+        font-weight: 700;
+      }
+      .hero-slideshow img {
+        position: absolute;
+        top: 11%;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        object-fit: fill;
+        opacity: 0;
+        transition: opacity 1.5s ease-in-out;
+      }
+
+      .hero-slideshow img.active {
+        opacity: 1;
+      }
+
+      /* Optional: Add a subtle overlay to improve text readability on images */
+      .hero-overlay::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background: #58555566; /* Dark overlay */
+        z-index: -1;
+      }
+    </style>
+  </head>
+  <body class="bg-gray-50">
+    <header class="fixed w-full bg-white shadow-md z-50">
+      <div class="container mx-auto px-4 flex items-center justify-between">
+        <div class="flex items-center">
+          <a href="index.html" class="text-3xl font-['Pacifico'] text-primary">
+            <img
+              src="images/Inidhu education logo.png"
+              alt="Inidhu Logo"
+              style="height: 80px; width: 170px; padding: 0px 0px 23px 20px"
+            />
+          </a>
+        </div>
+
+        <nav class="hidden lg:flex items-center space-x-8">
+          <a
+            href="index.html"
+            class="nav-link active text-gray-800 font-medium hover:text-primary transition-colors"
+            >Home</a
+          >
+          <a
+            href="about.html"
+            class="nav-link text-gray-800 font-medium hover:text-primary transition-colors"
+            >About Us</a
+          >
+          <a
+            href="programs.html"
+            class="nav-link text-gray-800 font-medium hover:text-primary transition-colors"
+            >Programs</a
+          >
+          <a
+            href="impact.html"
+            class="nav-link text-gray-800 font-medium hover:text-primary transition-colors"
+            >Impact</a
+          >
+          <!-- <a
+            href="founder-team.html"
+            class="nav-link text-gray-800 font-medium hover:text-primary transition-colors"
+            >Our Team</a
+          > -->
+          <a
+            href="success-stories.html"
+            class="nav-link text-gray-800 font-medium hover:text-primary transition-colors"
+            >Success Stories</a
+          >
+          <a
+            href="newsletter.html"
+            class="nav-link text-gray-800 font-medium hover:text-primary transition-colors"
+            >Newsletter</a
+          >
+          <a
+            href="contact.html"
+            class="nav-link text-gray-800 font-medium hover:text-primary transition-colors"
+            >Contact</a
+          >
+        </nav>
+
+        <div class="flex items-center">
+          <a
+            href="https://r.give.do/EDkcrNp1" target="_blank" rel="noopener noreferrer"
+            class="hidden lg:block bg-primary text-white px-6 py-2 !rounded-button font-medium hover:bg-opacity-90 transition-colors whitespace-nowrap"
+            >Donate Now</a
+          >
+
+          <button
+            id="mobile-menu-button"
+            class="lg:hidden w-10 h-10 flex items-center justify-center text-gray-700"
+          >
+            <i class="ri-menu-line ri-2x"></i>
+          </button>
+        </div>
+      </div>
+
+      <div
+        id="mobile-menu"
+        class="lg:hidden bg-white shadow-lg absolute w-full left-0 top-full transform -translate-y-full opacity-0 transition-all duration-300 ease-in-out pointer-events-none"
+      >
+        <div class="container mx-auto px-4 py-3">
+          <nav class="flex flex-col space-y-4 py-4">
+            <a
+              href="index.html"
+              class="text-gray-800 font-medium hover:text-primary transition-colors"
+              >Home</a
+            >
+            <a
+              href="about.html"
+              class="text-gray-800 font-medium hover:text-primary transition-colors"
+              >About Us</a
+            >
+            <a
+              href="programs.html"
+              class="text-gray-800 font-medium hover:text-primary transition-colors"
+              >Programs</a
+            >
+            <a
+              href="impact.html"
+              class="text-gray-800 font-medium hover:text-primary transition-colors"
+              >Impact</a
+            >
+            <!-- <a
+              href="founder-team.html"
+              class="text-gray-800 font-medium hover:text-primary transition-colors"
+              >Our Team</a
+            > -->
+            <a
+              href="success-stories.html"
+              class="text-gray-800 font-medium hover:text-primary transition-colors"
+              >Success Stories</a
+            >
+            <a
+              href="newsletter.html"
+              class="text-gray-800 font-medium hover:text-primary transition-colors"
+              >Newsletter</a
+            >
+            <a
+              href="contact.html"
+              class="text-gray-800 font-medium hover:text-primary transition-colors"
+              >Contact</a
+            >
+
+            <a
+              href="https://r.give.do/EDkcrNp1" target="_blank" rel="noopener noreferrer"
+              class="bg-primary text-white px-6 py-2 !rounded-button font-medium hover:bg-opacity-90 transition-colors text-center whitespace-nowrap"
+              >Donate Now</a
+            >
+          </nav>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section
+        class="hero-section min-h-[600px] md:min-h-[700px] flex items-center pt-20 relative overflow-hidden"
+      >
+        <div class="hero-slideshow absolute inset-0 w-full h-full"></div>
+        <div class="hero-overlay w-full h-full flex items-center relative z-10">
+          <div class="container mx-auto px-4 py-16 md:py-20">
+            <div class="max-w-2xl">
+              <h1
+                class="text-4xl md:text-5xl lg:text-6xl font-extrabold text-white mb-6"
+              >
+                Empowering Lives Through Education
+              </h1>
+              <p class="text-lg md:text-xl text-white mb-8">
+                We believe every child deserves access to quality education
+                regardless of their background. Join us in building a brighter
+                future for underprivileged communities.
+              </p>
+              <div class="flex flex-wrap gap-4">
+                <a
+                  href="programs.html"
+                  class="bg-primary text-white px-8 py-3 !rounded-button font-medium hover:bg-blue-600 transition-colors whitespace-nowrap shadow-md"
+                  >Our Programs</a
+                >
+                <a
+                  href="https://r.give.do/EDkcrNp1" target="_blank" rel="noopener noreferrer"
+                  class="bg-white border-2 border-primary text-primary px-8 py-3 !rounded-button font-medium hover:bg-gray-100 transition-colors whitespace-nowrap shadow-md"
+                  >Donate Now</a
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+          <div class="max-w-4xl mx-auto text-center">
+            <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-6">
+              Welcome to Inidhu Education Foundation
+            </h2>
+            <!-- <p class="text-lg text-gray-700 mb-4">
+              Inidhu Education Foundation is committed to ensuring quality
+              foundational education for all children through a stimulating
+              learning environment. We closely collaborate with the government
+              system to bring impactful changes in the education space,
+              especially in Thiruvarur district, Tamil Nadu.
+            </p> -->
+            <p class="text-xl italic mt-6">
+              🌱 Vision:<br />
+              <span class="font-semibold text-3xl"
+                >"To ensure equitable access to quality education for all
+                children."</span
+              >
+            </p>
+            <!-- <p class="text-xl italic text-primary mt-6">
+              🌱 Mission:<br />
+              <span class="font-semibold"
+                >"To provide high-quality Early Childhood Education and
+                Foundational learning for children aged 3 to 8 through play and
+                activity-based learning"</span
+              >
+            </p> -->
+          </div>
+        </div>
+      </section>
+
+      <!-- <section class="py-20 md:py-28 bg-white">
+        <div class="container mx-auto px-4">
+          <div class="text-center max-w-3xl mx-auto mb-16">
+            <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
+              Our Mission
+            </h2>
+            <p class="text-lg text-gray-700">
+              Inidhu Education Foundation is dedicated to breaking the cycle of
+              poverty through education, empowering communities, and creating
+              sustainable change for generations to come.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div
+              class="bg-white rounded-lg shadow-lg p-8 transition-transform hover:-translate-y-2 hover:shadow-xl"
+            >
+              <div
+                class="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mb-6 mx-auto"
+              >
+                <i class="ri-book-open-line ri-2x text-primary"></i>
+              </div>
+              <h3 class="text-xl font-bold text-gray-900 mb-3 text-center">
+                Quality Education
+              </h3>
+              <p class="text-gray-700 text-center">
+                We provide access to quality education for underprivileged
+                children through scholarships, learning centers, and educational
+                resources.
+              </p>
+            </div>
+
+            <div
+              class="bg-white rounded-lg shadow-lg p-8 transition-transform hover:-translate-y-2 hover:shadow-xl"
+            >
+              <div
+                class="w-16 h-16 bg-green-100 rounded-full flex items-center justify-center mb-6 mx-auto"
+              >
+                <i class="ri-team-line ri-2x text-secondary"></i>
+              </div>
+              <h3 class="text-xl font-bold text-gray-900 mb-3 text-center">
+                Community Empowerment
+              </h3>
+              <p class="text-gray-700 text-center">
+                We work with local communities to build sustainable education
+                systems and empower parents and leaders to support children's
+                learning.
+              </p>
+            </div>
+
+            <div
+              class="bg-white rounded-lg shadow-lg p-8 transition-transform hover:-translate-y-2 hover:shadow-xl"
+            >
+              <div
+                class="w-16 h-16 bg-yellow-100 rounded-full flex items-center justify-center mb-6 mx-auto"
+              >
+                <i class="ri-heart-line ri-2x text-orange-500"></i>
+              </div>
+              <h3 class="text-xl font-bold text-gray-900 mb-3 text-center">
+                Holistic Development
+              </h3>
+              <p class="text-gray-700 text-center">
+                We focus on the whole child through programs that address
+                health, nutrition, social-emotional learning, and life skills
+                development.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section> -->
+
+      <section class="py-20 bg-gray-100">
+        <div class="container mx-auto px-4">
+          <div
+            class="flex flex-col-reverse md:flex-row items-center max-w-6xl mx-auto"
+          >
+            <div class="md:w-1/2 text-center md:text-left mt-8 md:mt-0 md:pr-8">
+              <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
+                Memorandum of Understanding
+              </h2>
+              <p class="text-lg text-gray-700">
+                A Memorandum of Understanding with Inidhu Education Foundation
+                was signed by District Collector Mrs. T. Charusree, IAS at the
+                Thiruvarur District Collectorate to initiate District
+                Educational Quality Improvement Programmes(DEQUIP) in the
+                District.
+              </p>
+            </div>
+
+            <div class="md:w-1/2 flex justify-center items-center">
+              <div
+                class="w-full max-w-[400px] h-[300px] overflow-hidden shadow-lg"
+                style="border-radius: 10px"
+              >
+                <img
+                  src="images/mou-signing.jpeg"
+                  alt="MoU Signing with District Collector"
+                  class="w-full h-full object-fit"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+          <div class="flex flex-col md:flex-row items-center max-w-6xl mx-auto">
+            <div class="md:w-1/2 flex justify-center items-center mb-8 md:mb-0">
+              <div
+                class="w-full max-w-[400px] h-[300px] overflow-hidden shadow-lg"
+                style="border-radius: 10px"
+              >
+                <img
+                  src="images/mou-news.jpeg"
+                  alt="Newspaper Coverage of MOU"
+                  class="w-full h-full object-fit"
+                />
+              </div>
+            </div>
+
+            <div class="md:w-1/2 text-center md:text-left md:pl-8">
+              <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
+                Featured in News
+              </h2>
+              <p class="text-lg text-gray-700">
+                The partnership between Inidhu Education Foundation and the
+                District Administration of Thiruvarur was highlighted in local
+                newspapers.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- <section class="py-20 bg-gray-100">
+        <div class="container mx-auto px-4">
+          <div
+            class="flex flex-col-reverse md:flex-row items-center max-w-6xl mx-auto"
+          >
+            <div class="md:w-1/2 text-center md:text-left mt-8 md:mt-0 md:pr-8">
+              <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
+                NMMS Training Support
+              </h2>
+              <p class="text-lg text-gray-700">
+                Inidhu facilitated special NMMS exam training sessions for 8th
+                grade students across Thiruvarur. Over 2,300 students from 404
+                schools benefited.
+              </p>
+            </div>
+
+            <div class="md:w-1/2 flex justify-center items-center">
+              <div
+                class="w-full max-w-[400px] h-[300px] overflow-hidden rounded-xl shadow-lg"
+              >
+                <img
+                  src="images/nmms-training.jpeg"
+                  alt="NMMS Training News Coverage"
+                  class="w-full h-full object-cover"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+      </section> -->
+
+      <!-- Reach & Impact Section -->
+      <section class="py-20 bg-gray-100">
+        <div class="container mx-auto px-4">
+          <div class="max-w-4xl mx-auto text-center mb-12">
+            <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
+              Our Reach & Impact
+            </h2>
+            <!-- <p class="text-lg text-gray-700">We are proud of the positive change we are making in the community. Here are some highlights of our reach and impact so far.</p> -->
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-10 max-w-5xl mx-auto">
+            <div
+              class="flex flex-col items-center bg-white rounded-lg shadow-lg p-6"
+            >
+              <img
+                src="images/impactt1.png"
+                alt="Impact 1"
+                class="w-full h-64 object-fit rounded-md mb-4"
+              />
+              <h3 class="text-xl pt-2 font-semibold text-gray-800 mb-2">
+                FSSP program
+              </h3>
+              <!-- <p class="text-gray-600 text-center">Our programs have reached hundreds of children in underserved communities, providing them with quality foundational education and new opportunities for growth.</p> -->
+            </div>
+            <div
+              class="flex flex-col items-center bg-white rounded-lg shadow-lg p-6"
+            >
+              <img
+                src="images/impact2.png"
+                alt="Impact 2"
+                class="w-full h-64 object-fit rounded-md mb-4"
+              />
+              <h3 class="text-xl pt-2 font-semibold text-gray-800 mb-2">
+                EQUIP
+              </h3>
+              <!-- <p class="text-gray-600 text-center">Through our dedicated efforts, we have empowered students and families, fostering a culture of learning and hope for a brighter future.</p> -->
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- <section class="py-20 bg-white-100">
+        <div class="container mx-auto px-4">
+          <div class="grid grid-cols-1 md:grid-cols-1 gap-10 w-full mx-auto">
+            <div
+              class="flex flex-col items-center bg-white rounded-lg shadow-lg p-6"
+            >
+              <img
+                src="images/WhatsApp Image 2025-08-14 at 10.42.27 AM.jpeg"
+                class="w-full max-w-3xl h-auto rounded-[2rem] object-cover"
+                alt="Community Impact"
+              />
+            </div>
+          </div>
+        </div>
+      </section> -->
+      <section class="bg-white py-2">
+        <div class="container mx-auto px-4">
+          <!-- <h2 class="text-3xl font-bold text-center text-gray-900 mb-10">
+            📷 Gallery
+          </h2> -->
+
+          <div class="relative flex flex-col items-center">
+            <!-- Full-width container -->
+            <div
+              id="carousel-container"
+              class="w-full max-w-5xl mx-auto overflow-hidden rounded-2xl shadow-lg relative group"
+            >
+              <!-- Slides track -->
+              <div
+                id="gallery-slides"
+                class="flex transition-transform duration-700 ease-in-out"
+              >
+                <img
+                  src="images/First.jpeg"
+                  class="w-full h-[500px] object-fit flex-shrink-0 rounded-2xl"
+                />
+                <img
+                  src="images/Second.jpeg"
+                  class="w-full h-[500px] object-fit flex-shrink-0 rounded-2xl"
+                />
+                <img
+                  src="images/Third.jpeg"
+                  class="w-full h-[500px] object-fit flex-shrink-0 rounded-2xl"
+                />
+              </div>
+
+              <!-- Arrows -->
+              <button
+                id="prev-slide"
+                class="absolute top-1/2 left-4 transform -translate-y-1/2 bg-white/70 hover:bg-white text-gray-700 rounded-full p-2 shadow hidden group-hover:block z-10"
+              >
+                <i class="ri-arrow-left-s-line text-2xl"></i>
+              </button>
+              <button
+                id="next-slide"
+                class="absolute top-1/2 right-4 transform -translate-y-1/2 bg-white/70 hover:bg-white text-gray-700 rounded-full p-2 shadow hidden group-hover:block z-10"
+              >
+                <i class="ri-arrow-right-s-line text-2xl"></i>
+              </button>
+            </div>
+
+            <!-- Pagination Dots -->
+            <div id="dots" class="flex space-x-2 mt-4"></div>
+          </div>
+        </div>
+      </section>
+      <!-- JavaScript (responsive with full width) -->
+      <script>
+        const gallery = document.getElementById("gallery-slides");
+        const container = document.getElementById("carousel-container");
+        const nextBtn = document.getElementById("next-slide");
+        const prevBtn = document.getElementById("prev-slide");
+        const dotsContainer = document.getElementById("dots");
+
+        const totalSlides = gallery.children.length;
+        let currentIndex = 0;
+        let interval;
+
+        // Create dots
+        for (let i = 0; i < totalSlides; i++) {
+          const dot = document.createElement("button");
+          dot.className =
+            "w-3 h-3 rounded-full bg-gray-300 hover:bg-gray-400 transition-all";
+          dotsContainer.appendChild(dot);
+        }
+
+        const dots = dotsContainer.children;
+
+        function updateDots() {
+          Array.from(dots).forEach((dot, i) => {
+            dot.classList.toggle("bg-gray-800", i === currentIndex);
+            dot.classList.toggle("bg-gray-300", i !== currentIndex);
+          });
+        }
+
+        function updateSlide() {
+          const slideWidth = container.offsetWidth;
+          gallery.style.transform = `translateX(-${
+            currentIndex * slideWidth
+          }px)`;
+          updateDots();
+        }
+
+        function nextSlide() {
+          currentIndex = (currentIndex + 1) % totalSlides;
+          updateSlide();
+        }
+
+        function prevSlide() {
+          currentIndex = (currentIndex - 1 + totalSlides) % totalSlides;
+          updateSlide();
+        }
+
+        Array.from(dots).forEach((dot, i) => {
+          dot.addEventListener("click", () => {
+            currentIndex = i;
+            updateSlide();
+          });
+        });
+
+        function startAutoSlide() {
+          interval = setInterval(nextSlide, 3000);
+        }
+
+        function stopAutoSlide() {
+          clearInterval(interval);
+        }
+
+        nextBtn.addEventListener("click", nextSlide);
+        prevBtn.addEventListener("click", prevSlide);
+        container.addEventListener("mouseenter", stopAutoSlide);
+        container.addEventListener("mouseleave", startAutoSlide);
+
+        // Touch support
+        let startX = 0;
+        container.addEventListener("touchstart", (e) => {
+          startX = e.touches[0].clientX;
+          stopAutoSlide();
+        });
+
+        container.addEventListener("touchend", (e) => {
+          const endX = e.changedTouches[0].clientX;
+          const diff = endX - startX;
+          if (Math.abs(diff) > 50) {
+            if (diff < 0) nextSlide();
+            else prevSlide();
+          }
+          startAutoSlide();
+        });
+
+        // Responsive support
+        window.addEventListener("resize", updateSlide);
+
+        // Init
+        updateSlide();
+        startAutoSlide();
+      </script>
+    </main>
+
+    <footer class="bg-gray-900 text-white py-16 md:py-20">
+      <div class="container mx-auto px-4">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mb-12">
+          <div>
+            <h3 class="text-xl font-bold mb-4">About Inidhu</h3>
+            <p class="text-gray-400 mb-6">
+              At Inidhu, we are committed to ensuring quality education for all
+              children. In August 2024, we signed a Memorandum of Understanding
+              (MoU) with the District Collector of Thiruvarur to initiate and
+              implement District Educational Quality Improvement Programs
+              (DEQUIP) in the district. As part of this collaboration, we have
+              been provided with a dedicated space at the District Collectorate
+              to drive our efforts.
+            </p>
+            <div class="flex space-x-4">
+              <a
+                href="https://www.facebook.com/people/Inidhu-Education-Foundation/61565926177822/"
+                target="_blank"
+                class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center hover:bg-primary transition-colors"
+              >
+                <i class="ri-facebook-fill"></i>
+              </a>
+              <a
+                href="https://www.youtube.com/@InidhuEducationFoundation"
+                target="_blank"
+                class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center hover:bg-primary transition-colors"
+              >
+                <i class="ri-youtube-fill"></i>
+              </a>
+              <a
+                href="https://www.instagram.com/inidhueducationfoundation/"
+                target="_blank"
+                class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center hover:bg-primary transition-colors"
+              >
+                <i class="ri-instagram-fill"></i>
+              </a>
+              <a
+                href="https://www.linkedin.com/company/inidhu-education-foundation/"
+                target="_blank"
+                class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center hover:bg-primary transition-colors"
+              >
+                <i class="ri-linkedin-fill"></i>
+              </a>
+            </div>
+          </div>
+
+          <div>
+            <h3 class="text-xl font-bold mb-4">Quick Links</h3>
+            <div class="grid grid-cols-2 gap-x-4 gap-y-3">
+              <ul class="space-y-3">
+                <li>
+                  <a
+                    href="about.html"
+                    class="text-gray-400 hover:text-white transition-colors"
+                    >About Us</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="programs.html"
+                    class="text-gray-400 hover:text-white transition-colors"
+                    >Our Programs</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="impact.html"
+                    class="text-gray-400 hover:text-white transition-colors"
+                    >Impact</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="donate.html"
+                    class="text-gray-400 hover:text-white transition-colors"
+                    >Donate</a
+                  >
+                </li>
+              </ul>
+              <ul class="space-y-3">
+                <!-- <li>
+                  <a
+                    href="founder-team.html"
+                    class="text-gray-400 hover:text-white transition-colors"
+                    >Our Team</a
+                  >
+                </li> -->
+                <li>
+                  <a
+                    href="success-stories.html"
+                    class="text-gray-400 hover:text-white transition-colors"
+                    >Success Stories</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="contact.html"
+                    class="text-gray-400 hover:text-white transition-colors"
+                    >Contact Us</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="newsletter.html"
+                    class="text-gray-400 hover:text-white transition-colors"
+                    >Newsletter</a
+                  >
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <div>
+            <h3 class="text-xl font-bold mb-4">Contact Us</h3>
+            <ul class="space-y-3">
+              <li class="flex items-start">
+                <div class="w-5 h-5 flex items-center justify-center mt-1 mr-3">
+                  <i class="ri-map-pin-line"></i>
+                </div>
+                <span class="text-gray-400"
+                  >Inidhu Education Foundation (Reg No: 43/2024), 46F,
+                  Mettuppalaiyam, East Byepass Road, Vijayapuram, Thiruvarur
+                  District Tamil Nadu - 610001
+                </span>
+              </li>
+              <li class="flex items-center">
+                <div class="w-5 h-5 flex items-center justify-center mr-3">
+                  <i class="ri-phone-line"></i>
+                </div>
+                <span class="text-gray-400">+91 8825952136</span>
+              </li>
+              <li class="flex items-center">
+                <div class="w-5 h-5 flex items-center justify-center mr-3">
+                  <i class="ri-mail-line"></i>
+                </div>
+                <span class="text-gray-400">inidhueducation@gmail.com</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="border-t border-gray-800 pt-8">
+          <div class="flex flex-col md:flex-row justify-between items-center">
+            <p class="text-gray-400 text-sm mb-4 md:mb-0">
+              © 2025 Inidhu Education Foundation. All rights reserved.
+            </p>
+            <div class="flex space-x-6">
+              <a
+                href="#"
+                class="text-gray-400 hover:text-white text-sm transition-colors"
+                >Privacy Policy</a
+              >
+              <a
+                href="#"
+                class="text-gray-400 hover:text-white text-sm transition-colors"
+                >Terms of Service</a
+              >
+              <a
+                href="#"
+                class="text-gray-400 hover:text-white text-sm transition-colors"
+                >Cookie Policy</a
+              >
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      document.addEventListener("DOMContentLoaded", () => {
+        const slideshowContainer = document.querySelector(".hero-slideshow");
+        const images = [
+          "images/Teacher teachnig in ECCE center.jpeg",
+          "images/Teacher in classroom.jpeg",
+          "images/student playing photo 2.jpeg",
+          "images/student palying in ECCEcenter.jpeg",
+          "images/Me Engaging with stuents.jpg",
+        ]; // Replace with your actual image paths
+
+        let currentImageIndex = 0;
+
+        function createAndAppendImage(src, isActive = false) {
+          const img = document.createElement("img");
+          img.src = src;
+          img.alt = "Empowering Lives Through Education";
+          if (isActive) {
+            img.classList.add("active");
+          }
+          slideshowContainer.appendChild(img);
+        }
+
+        // Initialize with all images
+        images.forEach((src, index) => {
+          createAndAppendImage(src, index === 0);
+        });
+
+        const allSlides = slideshowContainer.querySelectorAll("img");
+
+        function nextSlide() {
+          allSlides[currentImageIndex].classList.remove("active");
+          currentImageIndex = (currentImageIndex + 1) % allSlides.length;
+          allSlides[currentImageIndex].classList.add("active");
+        }
+
+        setInterval(nextSlide, 5000); // Change image every 5 seconds (5000 milliseconds)
+      });
+    </script>
+    <script id="mobile-menu-script">
+      document.addEventListener("DOMContentLoaded", function () {
+        const mobileMenuButton = document.getElementById("mobile-menu-button");
+        const mobileMenu = document.getElementById("mobile-menu");
+        let isMenuOpen = false;
+
+        mobileMenuButton.addEventListener("click", function () {
+          isMenuOpen = !isMenuOpen;
+
+          if (isMenuOpen) {
+            mobileMenu.classList.remove(
+              "-translate-y-full",
+              "opacity-0",
+              "pointer-events-none"
+            );
+            mobileMenu.classList.add(
+              "translate-y-0",
+              "opacity-100",
+              "pointer-events-auto"
+            );
+            mobileMenuButton.innerHTML = '<i class="ri-close-line ri-2x"></i>';
+          } else {
+            mobileMenu.classList.remove(
+              "translate-y-0",
+              "opacity-100",
+              "pointer-events-auto"
+            );
+            mobileMenu.classList.add(
+              "-translate-y-full",
+              "opacity-0",
+              "pointer-events-none"
+            );
+            mobileMenuButton.innerHTML = '<i class="ri-menu-line ri-2x"></i>';
+          }
+        });
+      });
+    </script>
+
+    <script id="counter-animation-script">
+      document.addEventListener("DOMContentLoaded", function () {
+        const counters = document.querySelectorAll(".counter");
+        const speed = 200;
+
+        const animateCounter = (counter) => {
+          const target = +counter.getAttribute("data-target");
+          const count = +counter.innerText;
+          const increment = target / speed;
+
+          if (count < target) {
+            counter.innerText = Math.ceil(count + increment);
+            setTimeout(() => animateCounter(counter), 1);
+          } else {
+            counter.innerText = target;
+          }
+        };
+
+        const observer = new IntersectionObserver(
+          (entries) => {
+            entries.forEach((entry) => {
+              if (entry.isIntersecting) {
+                animateCounter(entry.target);
+                observer.unobserve(entry.target);
+              }
+            });
+          },
+          { threshold: 0.5 }
+        );
+
+        counters.forEach((counter) => {
+          counter.innerText = "0";
+          observer.observe(counter);
+        });
+      });
+    </script>
+
+    <script id="smooth-scroll-script">
+      document.addEventListener("DOMContentLoaded", function () {
+        document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
+          anchor.addEventListener("click", function (e) {
+            e.preventDefault();
+
+            const targetId = this.getAttribute("href");
+            if (targetId === "#") return;
+
+            const targetElement = document.querySelector(targetId);
+            if (targetElement) {
+              window.scrollTo({
+                top: targetElement.offsetTop - 80,
+                behavior: "smooth",
+              });
+            }
+          });
+        });
+      });
+    </script>
+  </body>
+</html>

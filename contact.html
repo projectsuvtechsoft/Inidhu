@@ -1,0 +1,789 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/png" href="images/Inidhu-favicon.png" />
+    <title>Inidhu Education Foundation - Contact Us</title>
+    <script src="https://cdn.tailwindcss.com/3.4.16"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: { primary: "#4A90E2", secondary: "#50C878" },
+            borderRadius: {
+              none: "0px",
+              sm: "4px",
+              DEFAULT: "8px",
+              md: "12px",
+              lg: "16px",
+              xl: "20px",
+              "2xl": "24px",
+              "3xl": "32px",
+              full: "9999px",
+              button: "8px",
+            },
+          },
+        },
+      };
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Merriweather:wght@300;400;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.min.css"
+    />
+    <style>
+      :where([class^="ri-"])::before {
+        content: "\f3c2";
+      }
+      body {
+        font-family: "Merriweather", serif;
+      }
+      h1,
+      h2,
+      h3,
+      h4,
+      h5,
+      h6,
+      .nav-link {
+        font-family: "Montserrat", sans-serif;
+      }
+      .hero-section {
+        background-image: url("https://readdy.ai/api/search-image?query=education%2520foundation%2520with%2520diverse%2520group%2520of%2520happy%2520children%2520in%2520classroom%2520learning%2520environment%2520with%2520soft%2520natural%2520lighting%2520coming%2520from%2520left%2520side%2520creating%2520gradient%2520effect%2520perfect%2520for%2520text%2520overlay%2520on%2520left%2520side%2520professional%2520photography&width=1920&height=1080&seq=1&orientation=landscape");
+        background-size: cover;
+        background-position: center;
+      }
+      .hero-overlay {
+        background: linear-gradient(
+          90deg,
+          rgba(255, 255, 255, 0.95) 0%,
+          rgba(255, 255, 255, 0.9) 50%,
+          rgba(255, 255, 255, 0.4) 80%,
+          rgba(255, 255, 255, 0) 100%
+        );
+      }
+      input[type="number"]::-webkit-inner-spin-button,
+      input[type="number"]::-webkit-outer-spin-button {
+        -webkit-appearance: none;
+        margin: 0;
+      }
+      .nav-link {
+        position: relative;
+      }
+      .nav-link::after {
+        content: "";
+        position: absolute;
+        width: 0;
+        height: 2px;
+        bottom: -2px;
+        left: 0;
+        background-color: #4a90e2;
+        transition: width 0.3s ease;
+      }
+      .nav-link.active::after,
+      .nav-link:hover::after {
+        width: 100%;
+      }
+      .custom-checkbox {
+        display: none;
+      }
+      .checkbox-label {
+        display: flex;
+        align-items: center;
+        cursor: pointer;
+      }
+      .checkbox-custom {
+        width: 20px;
+        height: 20px;
+        border: 2px solid #4a90e2;
+        border-radius: 4px;
+        margin-right: 10px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        transition: all 0.2s ease;
+      }
+      .checkbox-custom i {
+        color: white;
+        font-size: 12px;
+        visibility: hidden;
+      }
+      .custom-checkbox:checked + .checkbox-label .checkbox-custom {
+        background-color: #4a90e2;
+      }
+      .custom-checkbox:checked + .checkbox-label .checkbox-custom i {
+        visibility: visible;
+      }
+      .custom-switch {
+        position: relative;
+        display: inline-block;
+        width: 50px;
+        height: 24px;
+      }
+      .custom-switch input {
+        opacity: 0;
+        width: 0;
+        height: 0;
+      }
+      .switch-slider {
+        position: absolute;
+        cursor: pointer;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background-color: #ccc;
+        transition: 0.4s;
+        border-radius: 24px;
+      }
+      .switch-slider:before {
+        position: absolute;
+        content: "";
+        height: 18px;
+        width: 18px;
+        left: 3px;
+        bottom: 3px;
+        background-color: white;
+        transition: 0.4s;
+        border-radius: 50%;
+      }
+      input:checked + .switch-slider {
+        background-color: #4a90e2;
+      }
+      input:checked + .switch-slider:before {
+        transform: translateX(26px);
+      }
+      .counter {
+        font-family: "Montserrat", sans-serif;
+        font-weight: 700;
+      }
+    </style>
+  </head>
+  <body class="bg-gray-50">
+    <header class="fixed w-full bg-white shadow-md z-50">
+      <div class="container mx-auto px-4 flex items-center justify-between">
+        <div class="flex items-center">
+          <a href="index.html" class="text-3xl font-['Pacifico'] text-primary">
+            <img
+              src="images/Inidhu education logo.png"
+              alt="Inidhu Logo"
+              style="height: 80px; width: 170px; padding: 0px 0px 23px 20px"
+            />
+          </a>
+        </div>
+
+        <nav class="hidden lg:flex items-center space-x-8">
+          <a
+            href="index.html"
+            class="nav-link text-gray-800 font-medium hover:text-primary transition-colors"
+            >Home</a
+          >
+          <a
+            href="about.html"
+            class="nav-link text-gray-800 font-medium hover:text-primary transition-colors"
+            >About Us</a
+          >
+          <a
+            href="programs.html"
+            class="nav-link text-gray-800 font-medium hover:text-primary transition-colors"
+            >Programs</a
+          >
+          <a
+            href="impact.html"
+            class="text-gray-800 font-medium hover:text-primary transition-colors"
+            >Impact</a
+          >
+          <a
+            href="success-stories.html"
+            class="nav-link text-gray-800 font-medium hover:text-primary transition-colors"
+            >Success Stories</a
+          >
+          <a
+            href="newsletter.html"
+            class="nav-link text-gray-800 font-medium hover:text-primary transition-colors"
+            >Newsletter</a
+          >
+          <a
+            href="contact.html"
+            class="nav-link text-gray-800 font-medium hover:text-primary transition-colors"
+            >Contact</a
+          >
+        </nav>
+
+        <div class="flex items-center">
+          <a
+            href="https://r.give.do/EDkcrNp1" target="_blank" rel="noopener noreferrer"
+            class="hidden lg:block bg-primary text-white px-6 py-2 !rounded-button font-medium hover:bg-opacity-90 transition-colors whitespace-nowrap"
+            >Donate Now</a
+          >
+
+          <button
+            id="mobile-menu-button"
+            class="lg:hidden w-10 h-10 flex items-center justify-center text-gray-700"
+          >
+            <i class="ri-menu-line ri-2x"></i>
+          </button>
+        </div>
+      </div>
+
+      <div
+        id="mobile-menu"
+        class="lg:hidden bg-white shadow-lg absolute w-full left-0 top-full transform -translate-y-full opacity-0 transition-all duration-300 ease-in-out pointer-events-none"
+      >
+        <div class="container mx-auto px-4 py-3">
+          <nav class="flex flex-col space-y-4 py-4">
+            <a
+              href="index.html"
+              class="text-gray-800 font-medium hover:text-primary transition-colors"
+              >Home</a
+            >
+            <a
+              href="about.html"
+              class="text-gray-800 font-medium hover:text-primary transition-colors"
+              >About Us</a
+            >
+            <a
+              href="programs.html"
+              class="text-gray-800 font-medium hover:text-primary transition-colors"
+              >Programs</a
+            >
+            <a
+              href="impact.html"
+              class="text-gray-800 font-medium hover:text-primary transition-colors"
+              >Impact</a
+            >
+            <a
+              href="success-stories.html"
+              class="text-gray-800 font-medium hover:text-primary transition-colors"
+              >Success Stories</a
+            >
+            <a
+              href="newsletter.html"
+              class="text-gray-800 font-medium hover:text-primary transition-colors"
+              >Newsletter</a
+            >
+            <a
+              href="contact.html"
+              class="text-gray-800 font-medium hover:text-primary transition-colors"
+              >Contact</a
+            >
+            <a
+              href="https://r.give.do/EDkcrNp1" target="_blank" rel="noopener noreferrer"
+              class="bg-primary text-white px-6 py-2 !rounded-button font-medium hover:bg-opacity-90 transition-colors text-center whitespace-nowrap"
+              >Donate Now</a
+            >
+          </nav>
+        </div>
+      </div>
+    </header>
+
+    <main class="pt-28 pb-16">
+      <section class="bg-white py-16">
+        <div class="container mx-auto px-4 max-w-4xl">
+          <h1 class="text-4xl font-bold text-gray-900 mb-6 text-center">
+            Contact Us
+          </h1>
+          <p class="text-lg text-gray-700 mb-12 text-center">
+            We'd love to hear from you! Reach out to us through the following
+            channels.
+          </p>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+            <div class="bg-blue-50 rounded-lg shadow-lg p-8">
+              <div class="flex items-center mb-4">
+                <i class="ri-building-line ri-3x text-primary mr-4"></i>
+                <h2 class="text-3xl font-bold text-gray-900">Our Office</h2>
+              </div>
+              <ul class="space-y-4 text-lg text-gray-700">
+                <li class="flex items-start">
+                  <i class="ri-map-pin-line ri-xl text-primary mr-3 mt-1"></i>
+                  <span
+                    >Inidhu Education Foundation (Reg No: 43/2024), 46F,
+                  Mettuppalaiyam, East Byepass Road, Vijayapuram, Thiruvarur
+                  District Tamil Nadu - 610001</span
+                  >
+                </li>
+                <li class="flex items-center">
+                  <i class="ri-phone-line ri-xl text-primary mr-3"></i>
+                  <span>+91 88259 52136</span>
+                </li>
+                <li class="flex items-center">
+                  <i class="ri-mail-line ri-xl text-primary mr-3"></i>
+                  <span>inidhueducation@gmail.com</span>
+                </li>
+              </ul>
+            </div>
+
+            <div class="bg-green-50 rounded-lg shadow-lg p-8">
+              <div class="flex items-center mb-4">
+                <i class="ri-share-line ri-3x text-secondary mr-4"></i>
+                <h2 class="text-3xl font-bold text-gray-900">Follow Us</h2>
+              </div>
+              <p class="text-lg text-gray-700 mb-6">
+                Stay connected with our latest updates, news, and initiatives on
+                social media.
+              </p>
+              <div class="flex space-x-4 justify-center md:justify-start">
+                <a
+                  href="https://www.linkedin.com/company/inidhu-education-foundation/"
+                  target="_blank"
+                  class="w-14 h-14 md:w-16 md:h-16 flex items-center justify-center rounded-full bg-gray-800 text-white text-3xl hover:bg-primary transition-colors aspect-square"
+                >
+                  <i class="ri-linkedin-fill"></i>
+                </a>
+                <a
+                  href="https://www.facebook.com/people/Inidhu-Education-Foundation/61565926177822/"
+                  target="_blank"
+                  class="w-14 h-14 md:w-16 md:h-16 flex items-center justify-center rounded-full bg-gray-800 text-white text-3xl hover:bg-primary transition-colors aspect-square"
+                >
+                  <i class="ri-facebook-fill"></i>
+                </a>
+                <a
+                  href="https://www.instagram.com/inidhueducationfoundation/"
+                  target="_blank"
+                  class="w-14 h-14 md:w-16 md:h-16 flex items-center justify-center rounded-full bg-gray-800 text-white text-3xl hover:bg-primary transition-colors aspect-square"
+                >
+                  <i class="ri-instagram-fill"></i>
+                </a>
+                <a
+                  href="https://www.youtube.com/@InidhuEducationFoundation"
+                  target="_blank"
+                  class="w-14 h-14 md:w-16 md:h-16 flex items-center justify-center rounded-full bg-gray-800 text-white text-3xl hover:bg-primary transition-colors aspect-square"
+                >
+                  <i class="ri-youtube-fill"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="mt-16 bg-white p-8 rounded-lg shadow-lg">
+            <h2 class="text-3xl font-bold text-gray-900 mb-6 text-center">
+              Send Us a Message
+            </h2>
+            <form
+              id="contactForm"
+              method="POST"
+              action="https://script.google.com/macros/s/AKfycbzGLDRP-BBbuczsdZsNBab9EVxVX74-nFZVNvG0LLe_ujHkMizHSbD2EwVlfsJtz0galQ/exec"
+            >
+              <div>
+                <label for="name" class="block text-gray-700 font-medium mb-2">
+                  Your Name
+                </label>
+                <input
+                  type="text"
+                  id="name"
+                  name="name"
+                  class="w-full px-4 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-primary"
+                  placeholder="Enter your full name"
+                  required
+                />
+              </div>
+              <div>
+                <label for="email" class="block text-gray-700 font-medium mb-2">
+                  Your Email
+                </label>
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  class="w-full px-4 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-primary"
+                  placeholder="Enter your email address"
+                  required
+                />
+              </div>
+              <div>
+                <label
+                  for="subject"
+                  class="block text-gray-700 font-medium mb-2"
+                >
+                  Subject
+                </label>
+                <input
+                  type="text"
+                  id="subject"
+                  name="subject"
+                  class="w-full px-4 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-primary"
+                  placeholder="Enter the subject of your message"
+                  required
+                />
+              </div>
+              <div>
+                <label
+                  for="message"
+                  class="block text-gray-700 font-medium mb-2"
+                >
+                  Your Message
+                </label>
+                <textarea
+                  id="message"
+                  name="message"
+                  rows="6"
+                  class="w-full px-4 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-primary"
+                  placeholder="Type your message here"
+                  required
+                ></textarea>
+              </div>
+              <div class="text-center mt-4">
+                <button
+                  type="submit"
+                  id="submitButton"
+                  class="bg-primary text-white px-8 py-3 rounded-button font-semibold hover:bg-opacity-90 transition-colors"
+                >
+                  Send Message
+                </button>
+              </div>
+            </form>
+          </div>
+
+          <!-- Thank you message -->
+          <div
+            style="display: none"
+            id="thankyou_message"
+            class="text-center mt-10"
+          >
+            <h2 class="text-2xl font-semibold text-green-600">
+              ✅ Thanks for contacting us! We’ll get back to you soon.
+            </h2>
+          </div>
+
+          <script>
+            document
+              .getElementById("contactForm")
+              .addEventListener("submit", function (e) {
+                e.preventDefault();
+
+                const form = e.target;
+                const data = new FormData(form);
+                const submitButton = document.getElementById("submitButton");
+
+                submitButton.disabled = true;
+                submitButton.textContent = "Sending...";
+
+                fetch(form.action, {
+                  method: "POST",
+                  body: data,
+                })
+                  .then((res) => res.json())
+                  .then((data) => {
+                    if (data.success) {
+                      form.reset();
+                      form.style.display = "none";
+                      document.getElementById(
+                        "thankyou_message"
+                      ).style.display = "block";
+                    } else {
+                      alert("Submission failed: " + data.error);
+                    }
+                  })
+                  .catch((err) => {
+                    console.error("Submission error:", err);
+                    alert("Error submitting form. Please try again later.");
+                  })
+                  .finally(() => {
+                    submitButton.disabled = false;
+                    submitButton.textContent = "Send Message";
+                  });
+              });
+          </script>
+        </div>
+      </section>
+    </main>
+
+    <footer class="bg-gray-900 text-white py-12 md:py-16">
+      <div class="container mx-auto px-4">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mb-12">
+          <div>
+            <h3 class="text-xl font-bold mb-4">About Inidhu</h3>
+            <p class="text-gray-400 mb-6">
+              At Inidhu, we are committed to ensuring quality education for all
+              children. In August 2024, we signed a Memorandum of Understanding
+              (MoU) with the District Collector of Thiruvarur to initiate and
+              implement District Educational Quality Improvement Programs
+              (DEQUIP) in the district. As part of this collaboration, we have
+              been provided with a dedicated space at the District Collectorate
+              to drive our efforts.
+            </p>
+            <div class="flex space-x-4">
+              <a
+                href="https://www.facebook.com/people/Inidhu-Education-Foundation/61565926177822/"
+                target="_blank"
+                class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center hover:bg-primary transition-colors"
+              >
+                <i class="ri-facebook-fill"></i>
+              </a>
+              <a
+                href="https://www.youtube.com/@InidhuEducationFoundation"
+                target="_blank"
+                class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center hover:bg-primary transition-colors"
+              >
+                <i class="ri-youtube-fill"></i>
+              </a>
+              <a
+                href="https://www.instagram.com/inidhueducationfoundation/"
+                target="_blank"
+                class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center hover:bg-primary transition-colors"
+              >
+                <i class="ri-instagram-fill"></i>
+              </a>
+              <a
+                href="https://www.linkedin.com/company/inidhu-education-foundation/"
+                target="_blank"
+                class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center hover:bg-primary transition-colors"
+              >
+                <i class="ri-linkedin-fill"></i>
+              </a>
+            </div>
+          </div>
+
+          <div>
+            <h3 class="text-xl font-bold mb-4">Quick Links</h3>
+            <div class="grid grid-cols-2 gap-x-4 gap-y-3">
+              <ul class="space-y-3">
+                <li>
+                  <a
+                    href="about.html"
+                    class="text-gray-400 hover:text-white transition-colors"
+                    >About Us</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="programs.html"
+                    class="text-gray-400 hover:text-white transition-colors"
+                    >Our Programs</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="impact.html"
+                    class="text-gray-400 hover:text-white transition-colors"
+                    >Impact</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="donate.html"
+                    class="text-gray-400 hover:text-white transition-colors"
+                    >Donate</a
+                  >
+                </li>
+              </ul>
+              <ul class="space-y-3">
+              <li>
+                <a
+                  href="success-stories.html"
+                  class="text-gray-400 hover:text-white transition-colors"
+                  >Success Stories</a
+                >
+              </li>
+              <li>
+                <a
+                  href="newsletter.html"
+                  class="text-gray-400 hover:text-white transition-colors"
+                  >Newsletter</a
+                >
+              </li>
+              <li>
+                <a
+                  href="contact.html"
+                  class="text-gray-400 hover:text-white transition-colors"
+                  >Contact Us</a
+                >
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <div>
+            <h3 class="text-xl font-bold mb-4">Contact Us</h3>
+            <ul class="space-y-3">
+              <li class="flex items-start">
+                <div class="w-5 h-5 flex items-center justify-center mt-1 mr-3">
+                  <i class="ri-map-pin-line"></i>
+                </div>
+                <span class="text-gray-400"
+                  >Inidhu Education Foundation (Reg No: 43/2024), 46F,
+                  Mettuppalaiyam, East Byepass Road, Vijayapuram, Thiruvarur
+                  District Tamil Nadu - 610001
+                </span>
+              </li>
+              <li class="flex items-center">
+                <div class="w-5 h-5 flex items-center justify-center mr-3">
+                  <i class="ri-phone-line"></i>
+                </div>
+                <span class="text-gray-400">+91 8825952136</span>
+              </li>
+              <li class="flex items-center">
+                <div class="w-5 h-5 flex items-center justify-center mr-3">
+                  <i class="ri-mail-line"></i>
+                </div>
+                <span class="text-gray-400">inidhueducation@gmail.com</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="border-t border-gray-800 pt-8">
+          <div class="flex flex-col md:flex-row justify-between items-center">
+            <p class="text-gray-400 text-sm mb-4 md:mb-0">
+              © 2025 Inidhu Education Foundation. All rights reserved.
+            </p>
+            <div class="flex space-x-6">
+              <a
+                href="#"
+                class="text-gray-400 hover:text-white text-sm transition-colors"
+                >Privacy Policy</a
+              >
+              <a
+                href="#"
+                class="text-gray-400 hover:text-white text-sm transition-colors"
+                >Terms of Service</a
+              >
+              <a
+                href="#"
+                class="text-gray-400 hover:text-white text-sm transition-colors"
+                >Cookie Policy</a
+              >
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script id="mobile-menu-script">
+      document.addEventListener("DOMContentLoaded", function () {
+        const mobileMenuButton = document.getElementById("mobile-menu-button");
+        const mobileMenu = document.getElementById("mobile-menu");
+        let isMenuOpen = false;
+
+        mobileMenuButton.addEventListener("click", function () {
+          isMenuOpen = !isMenuOpen;
+
+          if (isMenuOpen) {
+            mobileMenu.classList.remove(
+              "-translate-y-full",
+              "opacity-0",
+              "pointer-events-none"
+            );
+            mobileMenu.classList.add(
+              "translate-y-0",
+              "opacity-100",
+              "pointer-events-auto"
+            );
+            mobileMenuButton.innerHTML = '<i class="ri-close-line ri-2x"></i>';
+          } else {
+            mobileMenu.classList.remove(
+              "translate-y-0",
+              "opacity-100",
+              "pointer-events-auto"
+            );
+            mobileMenu.classList.add(
+              "-translate-y-full",
+              "opacity-0",
+              "pointer-events-none"
+            );
+            mobileMenuButton.innerHTML = '<i class="ri-menu-line ri-2x"></i>';
+          }
+        });
+      });
+    </script>
+
+    <script id="counter-animation-script">
+      document.addEventListener("DOMContentLoaded", function () {
+        const counters = document.querySelectorAll(".counter");
+        const speed = 200;
+
+        const animateCounter = (counter) => {
+          const target = +counter.getAttribute("data-target");
+          const count = +counter.innerText;
+          const increment = target / speed;
+
+          if (count < target) {
+            counter.innerText = Math.ceil(count + increment);
+            setTimeout(() => animateCounter(counter), 1);
+          } else {
+            counter.innerText = target;
+          }
+        };
+
+        const observer = new IntersectionObserver(
+          (entries) => {
+            entries.forEach((entry) => {
+              if (entry.isIntersecting) {
+                animateCounter(entry.target);
+                observer.unobserve(entry.target);
+              }
+            });
+          },
+          { threshold: 0.5 }
+        );
+
+        counters.forEach((counter) => {
+          counter.innerText = "0";
+          observer.observe(counter);
+        });
+      });
+    </script>
+
+    <script id="smooth-scroll-script">
+      document.addEventListener("DOMContentLoaded", function () {
+        document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
+          anchor.addEventListener("click", function (e) {
+            e.preventDefault();
+
+            const targetId = this.getAttribute("href");
+            if (targetId === "#") return;
+
+            const targetElement = document.querySelector(targetId);
+            if (targetElement) {
+              window.scrollTo({
+                top: targetElement.offsetTop - 80,
+                behavior: "smooth",
+              });
+            }
+          });
+        });
+      });
+    </script>
+
+    <!-- <script
+      data-cfasync="false"
+      type="text/javascript"
+      src="form-submission-handler.js"
+    ></script> -->
+    <!-- <script>
+
+      document.addEventListener("DOMContentLoaded", function () {
+        const contactForm = document.getElementById("contactForm");
+        if (contactForm) {
+          contactForm.addEventListener("submit", function (event) {
+            // Remove this line to allow submission
+            // event.preventDefault();
+
+            // Optionally show loading or disable the button
+            const button = contactForm.querySelector("button[type='submit']");
+            button.disabled = true;
+            button.textContent = "Sending...";
+
+            // After submission completes (can’t listen to response directly here), reset form
+            setTimeout(() => {
+              alert("Message sent successfully!");
+              button.disabled = false;
+              button.textContent = "Send Message";
+              contactForm.reset();
+            }, 2000); // Just simulate after ~2s
+          });
+        }
+      });
+    </script> -->
+  </body>
+</html>
